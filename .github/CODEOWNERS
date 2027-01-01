@@ -250,7 +250,7 @@ extension/sdnotifyextension/                                         @open-telem
 extension/sdnotifyextension/go.*                                     @open-telemetry/collector-contrib-approvers
 extension/sigv4authextension/                                        @open-telemetry/collector-contrib-approvers @Aneurysm9
 extension/sigv4authextension/go.*                                    @open-telemetry/collector-contrib-approvers
-extension/solarwindsapmsettingsextension/                            @open-telemetry/collector-contrib-approvers @jerrytfleung @cheempz
+extension/solarwindsapmsettingsextension/                            @open-telemetry/collector-contrib-approvers @cheempz
 extension/solarwindsapmsettingsextension/go.*                        @open-telemetry/collector-contrib-approvers
 extension/storage/                                                   @open-telemetry/collector-contrib-approvers @atoulme @swiatekm @VihasMakwana
 extension/storage/go.*                                               @open-telemetry/collector-contrib-approvers

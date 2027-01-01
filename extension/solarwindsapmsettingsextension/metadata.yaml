@@ -7,7 +7,8 @@ status:
     development: [extension]
   distributions: []
   codeowners:
-    active: [jerrytfleung, cheempz]
+    active: [cheempz]
+    emeritus: [jerrytfleung]
 
 tests:
   config:
